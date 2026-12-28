@@ -10,8 +10,6 @@ My name is Zaynab, and I am a sophomore at MIT majoring in Mechanical Engineerin
 
 ---
 
-Nǐ hǎo, wǒ jiào Ān Zé Nà. Hěn gāoxìng rènshi nǐ! Wǒ shì Máshěng Lǐgōng Xuéyuàn de dà'èr xuéshēng, xué Jīxiè Gōngchéng hé Zhōngwén. Wǒ zài X-Ray Polarimetry shíyànshì zuò běnkēshēng yánjiūyuán.
-
 你好，我叫安泽娜。很高兴认识你！我是麻省理工学院的大二学生，学机械工程和中文。我在 X-Ray Polarimetry 实验室做本科生研究员。
-
+Nǐ hǎo, wǒ jiào Ān Zé Nà. Hěn gāoxìng rènshi nǐ! Wǒ shì Máshěng Lǐgōng Xuéyuàn de dà'èr xuéshēng, xué Jīxiè Gōngchéng hé Zhōngwén. Wǒ zài X-Ray Polarimetry shíyànshì zuò běnkēshēng yánjiūyuán.
 
