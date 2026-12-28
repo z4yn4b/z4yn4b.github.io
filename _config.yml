@@ -21,10 +21,13 @@ author: Zaynab Abdul-Kareem
 
 navbar-links:
   About Me: "aboutme"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-  Author's home: "https://deanattali.com"
+  Projects:
+    - GAIA Hackathon Binary Star Detector: "https://beautifuljekyll.com"
+    - The Timfinity Gauntlet: "https://www.markdowntutorial.com/"
+    - Logger Helmet Capstone Project: ""
+    - VEX Robotics 23-24 & 24-25: ""
+    - Kpop Photocard Holder: ""
+# Author's home: "https://deanattali.com"
 
 ################
 # --- Logo --- #
