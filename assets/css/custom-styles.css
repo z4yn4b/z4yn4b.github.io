@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Yusei+Magic&display=swap');
+
+:root {
+  --body-font: 'Gowun Dodum', sans-serif;
+  --header-font: 'Yusei Magic', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 400;
+}
