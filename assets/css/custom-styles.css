@@ -58,3 +58,8 @@ footer .footer-links a {
     width: 5rem;
   }
 }
+
+/* bar below the page title */
+.intro-header hr.small {
+  border-color: #4a2121;
+}
