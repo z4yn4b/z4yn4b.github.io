@@ -1,13 +1,10 @@
 ---
 layout: post
-title: Sample blog post to learn markdown tips
-subtitle: There's lots to learn!
-gh-repo: daattali/beautiful-jekyll
-gh-badge: [star, fork, follow]
-tags: [test]
-comments: true
+title: GAIA Hackathon Binary Star Detector
+subtitle: Program created to identify binary stars using GAIA space telescope data
+tags: [research, programming, communication]
 mathjax: true
-author: Bill Smith
+author: Zaynab Abdul-Kareem
 ---
 
 {: .box-success}
