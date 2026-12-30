@@ -54,6 +54,6 @@ footer .footer-links a {
 @media (min-width: 1200px) {
   .navbar-custom.top-nav-regular .avatar-container {
     width: 9rem;
-    bottom: -3rem;
+    bottom: -1rem;
   }
 }
