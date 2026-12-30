@@ -141,15 +141,15 @@ navbar-var-length: false
 # Personalize the colours in your website. Colour values can be any valid CSS colour
 
 page-col: "#FFFEFC"
-text-col: "#2c1414"
-link-col: "#008AFF"
+text-col: "#4a2121"
+#link-col: "#008AFF"
 hover-col: "#f9bbc6"
-navbar-col: "#2c1414"
-navbar-text-col: "#2c1414"
-navbar-border-col: "none"
-footer-col: "#9e5555"
-footer-text-col: "#9e5555"
-footer-link-col: "#2c1414"
+navbar-col: "#4a2121"
+navbar-text-col: "#4a2121"
+navbar-border-col: "#DDDDDD"
+footer-col: "#FFFEFC"
+footer-text-col: "#4a2121"
+footer-link-col: "#f15d57"
 footer-hover-col: "#f9bbc6"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
