@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Laser Spot Measurement Program
-subtitle: 
+subtitle: Program to measure laser used in REDSoX grating co-alignment laser metrology system
 cover-img: /assets/img/path.jpg
 thumbnail-img: /assets/img/thumb.png
 share-img: /assets/img/path.jpg
