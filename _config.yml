@@ -142,14 +142,14 @@ navbar-var-length: false
 
 page-col: "#FFFEFC"
 text-col: "#4a2121"
-#link-col: "#008AFF"
+link-col: "#008AFF"
 hover-col: "#f9bbc6"
-navbar-col: "#fff8e9"
+navbar-col: "#FFFEFC"
 navbar-text-col: "#4a2121"
 navbar-border-col: "#e5dfd1"
 footer-col: "#FFFEFC"
-footer-text-col: "#4a2121"
-footer-link-col: "#f15d57"
+footer-text-col: "#f15d57"
+footer-link-col: "#4a2121"
 footer-hover-col: "#f9bbc6"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
