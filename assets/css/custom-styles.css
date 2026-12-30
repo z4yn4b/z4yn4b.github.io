@@ -53,7 +53,7 @@ footer .footer-links a {
 /* logo size: wide screens */
 @media (min-width: 1200px) {
   .navbar-custom.top-nav-regular .avatar-container {
-    width: 7rem;
-    bottom: 1rem;
+    width: 6rem;
+    bottom: 0.5rem;
   }
 }
