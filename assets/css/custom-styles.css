@@ -8,31 +8,38 @@
 h1, h2, h3, h4, h5, h6 {
   font-weight: 400;
 }
+
 /* remove the glow */
-nav-search-input:focus {
+#nav-search-input:focus {
   box-shadow: none;
 }
 
 /* text you type */
-nav-search-input,
-nav-search-input:focus {
+#nav-search-input,
+#nav-search-input:focus {
   color: #4a2121;
 }
 
 /* the "Search" placeholder */
-nav-search-input::placeholder {
-  color: #4a2121;
-}
-/* changes colors of results */
-search-results-container a {
+#nav-search-input::placeholder {
   color: #4a2121;
 }
 
-/* changes the color of the x out button */
-nav-search-exit {
-  color: #4a2121;
+/* search results */
+#search-results-container a {
+  color: #FFC1D6;
+}
+
+/* the x out button */
+#nav-search-exit {
+  color: #f15d57;
 }
 
 #nav-search-exit:hover {
-  color: #f9bbc6;
+  color: #FFC1D6;
+}
+
+/* social icons */
+footer .footer-links a {
+  color: #f15d57;
 }
