@@ -43,3 +43,17 @@ h1, h2, h3, h4, h5, h6 {
 footer .footer-links a {
   color: #f15d57;
 }
+
+/* logo size: phones and smaller windows */
+.navbar-custom .avatar-container {
+  width: 4.5rem;
+  bottom: -2rem;
+}
+
+/* logo size: wide screens */
+@media (min-width: 1200px) {
+  .navbar-custom.top-nav-regular .avatar-container {
+    width: 9rem;
+    bottom: -3rem;
+  }
+}
